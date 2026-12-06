@@ -123,7 +123,7 @@ user_data = {}
 def main_menu():
     markup = types.ReplyKeyboardMarkup(resize_keyboard=True)
     markup.add("📊 Kunlik hisob-kitob", "🧮 1 dona somsa tannarxi")
-    markup.add("📜 Tarix", "Peskun sela")
+    markup.add("📜 Tarix", "sichqoncha suxrob")
     return markup
 
 
